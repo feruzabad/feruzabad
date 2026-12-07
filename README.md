@@ -9,7 +9,7 @@
   - [fix(api): apply network proxy to nzb_url / addurl NZB fetches](https://github.com/kipsilabs/altmount/pull/986) (2026-10-09)
 - **[virtualmin/virtualmin-gpl](https://github.com/virtualmin/virtualmin-gpl)** ★425
   - [Fix cloud DNS provider list for resellers and owners](https://github.com/virtualmin/virtualmin-gpl/pull/1318) (2026-10-30)
-- **[Viren070/AIOStreams](https://github.com/Viren070/AIOStreams)** ★3431
+- **[Viren070/AIOStreams](https://github.com/Viren070/AIOStreams)** ★3443
   - [fix(config): decrypt string and URL credentials set by the environment](https://github.com/Viren070/AIOStreams/pull/1528) (2026-10-15)
 - **[20jam/php-oop](https://github.com/20jam/php-oop)** ★25
   - [Feature/introduce composer autoloader](https://github.com/20jam/php-oop/pull/1) (2020-06-16)
@@ -17,6 +17,6 @@
   - [Fix cookie setting issue](https://github.com/mertyildiran/sentry/pull/1) (2019-08-26)
 - **[figpii/jquery](https://github.com/figpii/jquery)** ★0
   - [Global variable rework](https://github.com/figpii/jquery/pull/2) (2017-01-20)
-- **[vlucas/valitron](https://github.com/vlucas/valitron)** ★1596
+- **[vlucas/valitron](https://github.com/vlucas/valitron)** ★1595
   - [Added Turkish language.](https://github.com/vlucas/valitron/pull/147) (2016-01-15)
 <!-- CONTRIBUTIONS:END -->
