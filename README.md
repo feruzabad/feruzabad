@@ -3,7 +3,7 @@
 ## Open source contributions
 
 <!-- CONTRIBUTIONS:START -->
-- **[BreadJS/elnino](https://github.com/BreadJS/elnino)** ★946
+- **[BreadJS/elnino](https://github.com/BreadJS/elnino)** ★1201
   - [docs: add 14.42 and 14.40 to README firmware summary](https://github.com/BreadJS/elnino/pull/52) (2026-12-24)
 - **[kipsilabs/altmount](https://github.com/kipsilabs/altmount)** ★332
   - [feat(stremio): reuse recent imports of the same nzb_url](https://github.com/kipsilabs/altmount/pull/1078) (2026-11-25)
@@ -11,7 +11,7 @@
   - [fix(api): apply network proxy to nzb_url / addurl NZB fetches](https://github.com/kipsilabs/altmount/pull/986) (2026-10-09)
 - **[virtualmin/virtualmin-gpl](https://github.com/virtualmin/virtualmin-gpl)** ★429
   - [Fix cloud DNS provider list for resellers and owners](https://github.com/virtualmin/virtualmin-gpl/pull/1318) (2026-10-30)
-- **[Viren070/AIOStreams](https://github.com/Viren070/AIOStreams)** ★3549
+- **[Viren070/AIOStreams](https://github.com/Viren070/AIOStreams)** ★3557
   - [fix(config): decrypt string and URL credentials set by the environment](https://github.com/Viren070/AIOStreams/pull/1528) (2026-10-15)
 - **[20jam/php-oop](https://github.com/20jam/php-oop)** ★25
   - [Feature/introduce composer autoloader](https://github.com/20jam/php-oop/pull/1) (2020-06-16)
